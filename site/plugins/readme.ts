@@ -161,7 +161,7 @@ const parseDetails = (markdown: string, parentId: string): ParsedSection[] =>
     };
   });
 
-const parseReadme = (source: string) => {
+export const parseReadme = (source: string) => {
   const cleaned = source
     .replace(/^!\[[^\]]*\]\([^\n]+\)\s*/m, "")
     .trim();
@@ -188,7 +188,10 @@ const parseReadme = (source: string) => {
       children,
     };
   });
-  const sections = parsed.filter((section) => section.id !== "table-of-contents");
+  const sections = parsed.filter(
+    (section) =>
+      section.id !== "table-of-contents" && section.id !== "documentation",
+  );
   const about = sections.find((section) => section.id === "about");
   return { intro: about?.html ?? "", sections };
 };

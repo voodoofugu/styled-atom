@@ -4,22 +4,14 @@
 
 ### Table of contents
 
-- [Documentation](#documentation)
 - [About](#about)
+- [Documentation](#documentation)
 - [Installation](#installation)
 - [API](#api)
 - [Patterns](#patterns)
 - [Framework recipes](#framework-recipes)
 - [Troubleshooting](#troubleshooting)
 - [License](#license)
-
-<h2></h2>
-
-### Documentation
-
-This README is the source of truth; the
-[site](https://voodoofugu.github.io/styled-atom/) is the same text, easier to
-browse — searchable, with section navigation and live examples.
 
 <h2></h2>
 
@@ -32,6 +24,14 @@ It mounts ready-made CSS assets as browser-cacheable stylesheet links, loads CSS
 The library is useful in component workbenches, visual editors, previews, route-owned interfaces, portals, iframes and microfrontends. It works alongside CSS Modules, global styles and extracted bundles: traditional CSS can remain in the application shell while `styled-atom` owns dynamic UI surfaces.
 
 Here, **atomic** means a small unit of style ownership. It does not mean one-property utility classes or the Atomic CSS methodology.
+
+<h2></h2>
+
+### Documentation
+
+This README is the source of truth. The
+[documentation site](https://voodoofugu.github.io/styled-atom/) presents the
+same material with search, section navigation and live examples.
 
 <h2></h2>
 

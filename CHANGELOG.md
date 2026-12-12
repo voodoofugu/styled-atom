@@ -5,6 +5,11 @@ Semantic Versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- Place the README's `Documentation` section after `About` and omit that
+  README-only link from the generated documentation site.
+
 ## [5.0.0] - 2026-11-18
 
 ### Added
