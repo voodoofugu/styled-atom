@@ -3,7 +3,7 @@
 All notable changes to `styled-atom` are documented here. The project follows
 Semantic Versioning.
 
-## [5.1.0] - 2026-12-12
+## [5.0.1] - 2026-12-12
 
 ### Changed
 
