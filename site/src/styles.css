@@ -143,7 +143,7 @@ code { font-family: var(--mono); }
   border: 0;
   border-radius: 6px;
   background: transparent;
-  color: var(--ink-faint);
+  color: var(--ink-soft);
   cursor: pointer;
   font-family: var(--mono);
   font-size: 10px;
@@ -239,7 +239,7 @@ code { font-family: var(--mono); }
     var(--docs-arrow-corner) 100%,
     0 50%
   );
-  color: var(--ink-soft);
+  color: var(--ink);
   font-family: var(--mono);
   font-size: 12.5px;
   padding: 5px 9px 5px 16px;
@@ -537,9 +537,12 @@ code { font-family: var(--mono); }
   z-index: 3;
   width: 100%;
   margin-top: auto;
-  border-top: 1px solid color-mix(in srgb, white 12%, transparent);
-  background: #222d38;
-  color: #98a7b6;
+  border-top: 1px solid var(--line);
+  background: light-dark(
+    color-mix(in srgb, var(--bg) 92%, black),
+    color-mix(in srgb, var(--bg) 88%, white)
+  );
+  color: var(--ink-faint);
   font-family: var(--mono);
   font-size: 11px;
 }
@@ -566,14 +569,14 @@ code { font-family: var(--mono); }
 
 .site-footer a {
   background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat;
-  color: #d3dce5;
+  color: var(--ink-soft);
   text-decoration: none;
   transition: color 160ms ease, background-size 180ms ease;
 }
 .site-footer a:hover,
 .site-footer a:focus-visible {
   background-size: 100% 1px;
-  color: color-mix(in srgb, var(--accent) 60%, white);
+  color: var(--accent-ink);
 }
 .site-footer a::after { content: "↗" / ""; margin-left: 4px; }
 
