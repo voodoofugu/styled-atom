@@ -10,6 +10,8 @@ import "prismjs/components/prism-tsx";
 import "prismjs/components/prism-typescript";
 import type { Plugin } from "vite";
 
+import { isDocumentationSiteSection } from "./readme-policy.js";
+
 const VIRTUAL_ID = "virtual:styled-atom-readme";
 const RESOLVED_ID = `\0${VIRTUAL_ID}`;
 const README_FILE = resolve(
@@ -189,8 +191,7 @@ export const parseReadme = (source: string) => {
     };
   });
   const sections = parsed.filter(
-    (section) =>
-      section.id !== "table-of-contents" && section.id !== "documentation",
+    (section) => isDocumentationSiteSection(section.id),
   );
   const about = sections.find((section) => section.id === "about");
   return { intro: about?.html ?? "", sections };
